@@ -308,3 +308,20 @@ main > h1 {
         padding: 15px;
     }
 }
+
+/* Homepage content styling */
+
+main > section {
+    text-align: center;
+    padding: 25px;
+    background-color: var(--accent2-color);
+    border-radius: 8px;
+}
+
+main > section h2 {
+    margin-bottom: 15px;
+}
+
+main > section p {
+    line-height: 1.6;
+}
