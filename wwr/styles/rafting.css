@@ -124,8 +124,8 @@ article {
 
 .adventures {
     display: grid;
-    grid-template-columns: repeat(5, 1fr);
-    gap: 12px;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
     text-align: center;
 }
 
@@ -296,6 +296,10 @@ main > h1 {
         grid-template-columns: 1fr;
     }
 
+    .adventures {
+        grid-template-columns: 1fr;
+    }
+
     .employees img {
         height: 280px;
     }
@@ -324,4 +328,93 @@ main > section h2 {
 
 main > section p {
     line-height: 1.6;
+}
+
+/* Newsletter styling */
+.newsletter {
+    max-width: 600px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: var(--accent2-color);
+    border-radius: 8px;
+    text-align: center;
+}
+
+.newsletter h2 {
+    margin-bottom: 15px;
+}
+
+.newsletter form {
+    display: grid;
+    gap: 12px;
+}
+
+.newsletter label {
+    font-weight: bold;
+}
+
+.newsletter input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #777;
+    border-radius: 5px;
+    font: inherit;
+}
+
+.newsletter button {
+    padding: 12px;
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.newsletter button:hover {
+    background-color: var(--secondary-color);
+    color: #000;
+}
+
+.call-to-action {
+    text-align: center;
+    padding: 30px;
+    margin: 30px auto;
+    background-color: var(--primary-color);
+    color: white;
+    border-radius: 8px;
+}
+
+.call-to-action h2 {
+    color: white;
+    margin-bottom: 15px;
+}
+
+.call-to-action a {
+    display: inline-block;
+    padding: 12px 20px;
+    margin-top: 15px;
+    background-color: var(--secondary-color);
+    color: #000000;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+
+}
+
+th {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 12px;
+}
+
+td {
+    padding: 12px;
+    border: 1px solid #ccc;
+    text-align: center;
 }
