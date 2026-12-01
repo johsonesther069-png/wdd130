@@ -300,6 +300,11 @@ main > h1 {
         grid-template-columns: 1fr;
     }
 
+    .trip-grid {
+        grid-template-columns: 1fr;
+
+    }
+
     .employees img {
         height: 280px;
     }
